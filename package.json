@@ -1,0 +1,30 @@
+{
+  "name": "ghostuser",
+  "version": "0.1.0",
+  "description": "Synthetic user journeys CLI — run Playwright-based user flows against any web app and get a report",
+  "type": "module",
+  "bin": {
+    "ghostuser": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.49.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["playwright", "synthetic-users", "e2e", "testing", "cli"],
+  "license": "MIT"
+}
